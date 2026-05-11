@@ -5,6 +5,11 @@ import {
   Sparkles,
   ChevronRight,
   ExternalLink,
+  Code,
+  Globe,
+  Smartphone,
+  Database,
+  Wrench,
 } from 'lucide-react'
 
 import {
@@ -61,6 +66,10 @@ function App() {
 
             <a href="#projects" className="text-gray-300 hover:text-white">
               Projects
+            </a>
+
+            <a href="#skills" className="text-gray-300 hover:text-white">
+              Skills
             </a>
 
             <a href="#contact" className="text-gray-300 hover:text-white">
@@ -272,6 +281,158 @@ function App() {
                 </div>
               </motion.div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Skills */}
+      <section id="skills" className="py-24 px-6">
+        <div className="max-w-6xl mx-auto">
+          <motion.h2 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+            className="text-4xl font-bold text-center mb-16 bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent"
+          >
+            SKILLS
+          </motion.h2>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {/* Languages */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.1 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -5, transition: { duration: 0.2 } }}
+              className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-2xl p-6 hover:border-blue-400/30 transition-all duration-300"
+            >
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
+                  <Code className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white">LANGUAGES</h3>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {['C', 'Java', 'Python'].map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 bg-blue-500/10 border border-blue-500/20 rounded-lg text-sm text-blue-300 hover:bg-blue-500/20 transition-colors"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+
+            {/* Web */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -5, transition: { duration: 0.2 } }}
+              className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-2xl p-6 hover:border-green-400/30 transition-all duration-300"
+            >
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-500 rounded-lg flex items-center justify-center">
+                  <Globe className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white">WEB</h3>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {['HTML', 'CSS', 'JavaScript', 'React.js'].map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 bg-green-500/10 border border-green-500/20 rounded-lg text-sm text-green-300 hover:bg-green-500/20 transition-colors"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+
+            {/* Android */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -5, transition: { duration: 0.2 } }}
+              className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-2xl p-6 hover:border-purple-400/30 transition-all duration-300"
+            >
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
+                  <Smartphone className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white">ANDROID</h3>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {['Java', 'Kotlin', 'XML', 'Firebase'].map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 bg-purple-500/10 border border-purple-500/20 rounded-lg text-sm text-purple-300 hover:bg-purple-500/20 transition-colors"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+
+            {/* Core */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -5, transition: { duration: 0.2 } }}
+              className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-2xl p-6 hover:border-orange-400/30 transition-all duration-300"
+            >
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-red-500 rounded-lg flex items-center justify-center">
+                  <Database className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white">CORE</h3>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {['Data Structures & Algorithms', 'DBMS', 'OOP', 'Operating Systems'].map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 bg-orange-500/10 border border-orange-500/20 rounded-lg text-sm text-orange-300 hover:bg-orange-500/20 transition-colors"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+
+            {/* Tools */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.5 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -5, transition: { duration: 0.2 } }}
+              className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-2xl p-6 hover:border-indigo-400/30 transition-all duration-300 md:col-span-2 lg:col-span-1"
+            >
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-gradient-to-br from-indigo-500 to-blue-500 rounded-lg flex items-center justify-center">
+                  <Wrench className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white">TOOLS</h3>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {['Git', 'GitHub', 'VS Code', 'Android Studio'].map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 bg-indigo-500/10 border border-indigo-500/20 rounded-lg text-sm text-indigo-300 hover:bg-indigo-500/20 transition-colors"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
           </div>
         </div>
       </section>
