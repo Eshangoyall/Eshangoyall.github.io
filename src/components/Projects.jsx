@@ -46,7 +46,7 @@ const otherProjects = [
     icon: <Music className="w-6 h-6 text-white" />,
     iconBg: 'from-purple-500 to-pink-500',
     tech: ['Java', 'Kotlin', 'Firebase'],
-    githubUrl: null,
+    githubUrl: 'https://github.com/Eshangoyall/Survana-Music-Player',
     description:
       'Firebase-integrated Android application supporting real-time audio streaming, user authentication, and custom playlist management.',
   },
